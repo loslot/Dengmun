@@ -1,0 +1,87 @@
+{
+  "brand": "DengMun",
+  "nav": { "report": "Report a scam", "verify": "How we verify", "dispute": "Dispute a listing", "switchLang": "ខ្មែរ", "theme": "Switch light or dark mode" },
+  "home": {
+    "title": "Check before you transfer.",
+    "lead": "Search a phone number, bank account, Facebook page, Telegram handle or website. See whether people have reported it.",
+    "placeholder": "Phone, account, link or @handle",
+    "search": "Check",
+    "hint": "We never show who reported.",
+    "empty": "Type something to check.",
+    "types": { "phone": "Phone number", "account": "Bank account", "url": "Website", "handle": "Page or handle" },
+    "flowTitle": "How a report becomes public",
+    "flow": [
+      { "t": "Someone reports", "d": "They attach a screenshot as proof." },
+      { "t": "A moderator reviews", "d": "Nothing appears until it is approved." },
+      { "t": "It shows as reported", "d": "The owner can dispute a wrong listing." }
+    ]
+  },
+  "status": { "none": "No reports yet", "reported": "Reported", "verified": "Verified", "disputed": "Disputed" },
+  "result": {
+    "summary": "{n} approved reports",
+    "none": "No approved reports for this yet. That does not mean it is safe. Be careful before you send money.",
+    "categories": "Scam types reported",
+    "first": "First report",
+    "last": "Latest report",
+    "report": "Report this",
+    "dispute": "Dispute this listing",
+    "police": "Report to the police",
+    "note": "Based on community reports. This is not a police or court finding.",
+    "disputeOpen": "The owner has disputed this listing. A moderator is reviewing it.",
+    "disputeOutcome": "Dispute outcome"
+  },
+  "search": { "invalidTitle": "We could not read that", "invalid": "Enter a phone number, bank account number, website, Facebook or Telegram link, or @handle.", "again": "Try again" },
+  "report": {
+    "title": "Report a scam",
+    "lead": "A moderator reviews every report before it appears. Your identity is never shown.",
+    "target": "What are you reporting?",
+    "targetPh": "Phone, account, link or @handle",
+    "category": "Type of scam",
+    "description": "What happened?",
+    "descriptionHelp": "Keep it short and factual. Do not write other people’s names or ID numbers.",
+    "amount": "Amount lost (optional, USD)",
+    "evidence": "Screenshots",
+    "evidenceHelp": "Up to 3 images (JPG, PNG, WebP), 5 MB each. Only moderators can see them.",
+    "add": "Add screenshots",
+    "remove": "Remove",
+    "submit": "Send report",
+    "sending": "Sending…",
+    "doneTitle": "Report received",
+    "doneText": "A moderator will review it before it appears. If you lost money, also report to the police.",
+    "check": "Check this"
+  },
+  "dispute": {
+    "title": "Dispute a listing",
+    "lead": "If you own this phone number, account or page and the listing is wrong, tell us. A moderator replies within 7 days and the outcome is shown on the page.",
+    "target": "Listed item",
+    "message": "Why is it wrong?",
+    "contact": "How can we reach you? (e-mail or Telegram)",
+    "submit": "Send dispute",
+    "sending": "Sending…",
+    "doneTitle": "Dispute received",
+    "doneText": "The listing now shows as disputed while a moderator reviews it."
+  },
+  "verify": {
+    "title": "How we verify",
+    "blocks": [
+      { "t": "Every report is reviewed", "d": "Nothing is public until a moderator approves it. Reports without a clear description are rejected." },
+      { "t": "What “Verified” means", "d": "A listing is Verified when at least 3 different reporters have approved reports, or one report with evidence is confirmed by a moderator." },
+      { "t": "Wording stays neutral", "d": "We show how many reports exist. We never say someone is a scammer, and we never show names or ID photos." },
+      { "t": "You can dispute a listing", "d": "If a listing is wrong, the owner can send a dispute. A moderator answers within 7 days and the outcome is shown on the page." },
+      { "t": "Not a court decision", "d": "DengMun is a community tool, not a police or court finding. If you lost money, report to the police too." }
+    ]
+  },
+  "errors": {
+    "invalid_identifier": "We could not read that. Enter a phone number, account, link or @handle.",
+    "rate_limited": "Too many attempts. Wait a little and try again.",
+    "duplicate_report": "You already reported this.",
+    "captcha_failed": "Verification failed. Please try again.",
+    "validation_error": "Check the details you entered.",
+    "not_found": "Not found.",
+    "file_type": "That file type is not supported. Use JPG, PNG or WebP.",
+    "file_too_large": "That file is too large (5 MB maximum).",
+    "too_many_files": "You can attach up to 3 screenshots.",
+    "error": "Something went wrong. Please try again."
+  },
+  "footer": "A community tool, not a government service."
+}
